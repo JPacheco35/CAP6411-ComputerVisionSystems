@@ -1,0 +1,11 @@
+Epoch [1/10], Training Loss: 1.2840, Training Accuracy: 62.67%, Validation Loss: 0.7213, Validation Accuracy: 78.15%, Time: 30.57s
+Epoch [2/10], Training Loss: 0.6787, Training Accuracy: 78.56%, Validation Loss: 0.6106, Validation Accuracy: 81.64%, Time: 29.53s
+Epoch [3/10], Training Loss: 0.5901, Training Accuracy: 81.59%, Validation Loss: 0.5697, Validation Accuracy: 82.75%, Time: 30.03s
+Epoch [4/10], Training Loss: 0.5375, Training Accuracy: 83.35%, Validation Loss: 0.5467, Validation Accuracy: 84.18%, Time: 30.46s
+Epoch [5/10], Training Loss: 0.5026, Training Accuracy: 84.16%, Validation Loss: 0.5330, Validation Accuracy: 84.23%, Time: 29.72s
+Epoch [6/10], Training Loss: 0.4808, Training Accuracy: 84.48%, Validation Loss: 0.5246, Validation Accuracy: 84.29%, Time: 29.76s
+Epoch [7/10], Training Loss: 0.4516, Training Accuracy: 85.59%, Validation Loss: 0.5130, Validation Accuracy: 84.97%, Time: 30.34s
+Epoch [8/10], Training Loss: 0.4314, Training Accuracy: 86.19%, Validation Loss: 0.5047, Validation Accuracy: 84.66%, Time: 30.46s
+Epoch [9/10], Training Loss: 0.4160, Training Accuracy: 86.76%, Validation Loss: 0.4904, Validation Accuracy: 85.03%, Time: 30.57s
+Epoch [10/10], Training Loss: 0.3942, Training Accuracy: 87.48%, Validation Loss: 0.4921, Validation Accuracy: 85.03%, Time: 30.30s
+Total Training Time: 301.74s

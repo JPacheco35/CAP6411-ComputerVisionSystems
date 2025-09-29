@@ -1,0 +1,7 @@
+Loading Weights from dinoV2_finetuned_NOFA_har.pth
+Model Accuracy [897/1890]: 47.46031746031746
+Total Runtime = 7.376504802703857
+
+Loading Weights from dinoV2_finetuned_FA_har.pth
+Model Accuracy [1633/1890]: 86.4021164021164
+Total Runtime = 4.638888120651245

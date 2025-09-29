@@ -1,0 +1,11 @@
+image #1 runtime = 7.403860569000244 seconds
+image #2 runtime = 5.705507755279541 seconds
+image #3 runtime = 5.856283187866211 seconds
+image #4 runtime = 5.768519401550293 seconds
+image #5 runtime = 5.985488414764404 seconds
+image #6 runtime = 5.823937892913818 seconds
+image #7 runtime = 5.975229501724243 seconds
+image #8 runtime = 5.731115341186523 seconds
+image #9 runtime = 5.744782209396362 seconds
+image #10 runtime = 5.715158700942993 seconds
+FID Score: 360.72636916111287
